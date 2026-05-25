@@ -46,8 +46,7 @@ public class Chapter1Exercise1Application {
 			System.out.println("UPDATE OK -> firstName: " + updated.getFirstName() + ", marks: " + updated.getMarks());
 
 			// 5) DELETE
-			studentService.deleteById(updated.getId());
-			System.out.println("DELETE OK -> id: " + updated.getId());
+			//
 
 		} catch (Exception e) {
 			System.err.println("\n=================================================");
